@@ -1,6 +1,6 @@
 ## Overview
 
-Cyfrow Solutions is a Texas-based digital marketing and SEO agency (company size: 11–50 employees) offering a full suite of services to boost online visibility, drive traffic, and support sustainable growth for businesses. 
+Cyfrow Solutions is a Texas-based digital marketing and SEO agency (company size: 100–250 employees) offering a full suite of services to boost online visibility, drive traffic, and support sustainable growth for businesses. 
 [Capterra](https://www.capterra.com/services/sp/5565274/cyfrow-solutions/)
 
 ## History & Background
